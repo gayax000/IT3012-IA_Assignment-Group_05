@@ -13,6 +13,8 @@
 
 
 # imports from python standard library
+import utils.transport
+import utils.session
 import grading
 import importlib.util
 import optparse
