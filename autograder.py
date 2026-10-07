@@ -13,6 +13,10 @@
 
 
 # imports from python standard library
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 import grading
 import importlib.util
 import optparse
